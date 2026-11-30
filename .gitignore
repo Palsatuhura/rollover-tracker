@@ -1,0 +1,11 @@
+venv/
+config.json
+.secret_key
+rollover.json
+rollover.json.bak
+app.py.bak
+patch_auth.py
+patch_render.py
+patch_pa.py
+patch_setup.py
+__pycache__/
